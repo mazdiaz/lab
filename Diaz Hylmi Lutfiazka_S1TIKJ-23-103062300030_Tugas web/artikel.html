@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artikel • Mini Web</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+  <div class="container">
+    <h1>Diaz Hylmi Lutfiazka</h1>
+    <p>103062300030 - S1TIKJ-23-001</p>
+  </div>
+  <nav class="site-nav" aria-label="Navigasi utama">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Kembali ke Beranda">💻</a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-nav="home">Beranda</a></li>
+        <li><a href="fitur.html" data-nav="fitur">Fitur</a></li>
+        <li><a href="artikel.html" data-nav="artikel">Artikel</a></li>
+        <li><a href="tentang.html" data-nav="tentang">Tentang</a></li>
+        <li><a href="kontak.html" data-nav="kontak">Kontak</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="alertBtn" class="btn primary">Klik aq</button>
+        <button id="themeBtn" class="btn outline" aria-pressed="false">Theme</button>      </div>
+    </div>
+  </nav>
+</header>
+    <main class="container">
+      <section class="section">
+        <h2>Artikel</h2>
+        <article class="article card">
+          <img class="thumb" src="assets/article.svg" alt="Ilustrasi artikel" />
+          <h3>Insert title here yah jangan lupa</h3>
+          <p>
+            Jangan lupa isi ya my future self.
+          </p>
+        </article>
+        <article class="article card">
+          <img class="thumb" src="assets/article.svg" alt="Ilustrasi artikel kedua" />
+          <h3>Insert title here yah jangan lupa v.2</h3>
+          <p>
+            saya pake <code>nav</code>/<code>main</code>/<code>footer</code>,
+            kamu pakai apa?
+          </p>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> Tugas kecil. Dibuat dengan ❤️</p>
+    <a href="#" class="to-top">Kembali ke atas ↑</a>
+  </div>
+</footer>
+  </body>
+</html>

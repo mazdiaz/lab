@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="480" fill="url(#g)"/>
+  <g fill="#ffffff" opacity=".25">
+    <circle cx="200" cy="120" r="90"/>
+    <circle cx="520" cy="200" r="120"/>
+    <circle cx="880" cy="140" r="80"/>
+    <circle cx="1000" cy="340" r="140"/>
+    <circle cx="300" cy="360" r="120"/>
+  </g>
+  <g fill="white">
+    <text x="80" y="250" font-size="72" font-family="Segoe UI, Roboto, Arial" font-weight="700">Bangun web cepat.</text>
+    <text x="80" y="320" font-size="28" font-family="Segoe UI, Roboto, Arial" opacity=".95">
+      HTML semantik • CSS modern • JavaScript ringan
+    </text>
+  </g>
+</svg>

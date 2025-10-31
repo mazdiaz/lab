@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda • Mini Web</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+  <div class="container">
+    <h1>Diaz Hylmi Lutfiazka</h1>
+    <p>103062300030 - S1TIKJ-23-001</p>
+  </div>
+  <nav class="site-nav" aria-label="Navigasi utama">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo" aria-label="Kembali ke Beranda">💻</a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-nav="home">Beranda</a></li>
+        <li><a href="fitur.html" data-nav="fitur">Fitur</a></li>
+        <li><a href="artikel.html" data-nav="artikel">Artikel</a></li>
+        <li><a href="tentang.html" data-nav="tentang">Tentang</a></li>
+        <li><a href="kontak.html" data-nav="kontak">Kontak</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="alertBtn" class="btn primary">Klik aq</button>
+        <button id="themeBtn" class="btn outline" aria-pressed="false">Theme</button>
+      </div>
+    </div>
+  </nav>
+</header>
+    <main class="container">
+      <section class="section hero">
+        <img src="assets/hero.svg" alt="Ilustrasi hero" class="hero-img" />
+        <div class="hero-content">
+          <h2>Mulai dari yang sederhana, kembangkan seiring waktu.</h2>
+          <p class="lead">"If there's a hole, there's a way" - Tsu zu</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="fitur.html">Lihat Fitur</a>
+            <a class="btn outline" href="tentang.html">Tentang Proyek</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Idk what to write</h2>
+        <div class="grid">
+          <article class="card">
+            <img class="thumb" src="assets/feature.svg" alt="Kartu fitur"/>
+            <h3>gambar 1 I guess</h3>
+            <p>Yap yap yap</p>
+          </article>
+          <article class="card">
+            <img class="thumb" src="assets/article.svg" alt="Kartu artikel"/>
+            <h3>gambar 二</h3>
+            <p>Bla bla bla</p>
+          </article>
+          <article class="card">
+            <img class="thumb" src="assets/feature.svg" alt="Kartu validasi"/>
+            <h3>why is 6 scared at 7?</h3>
+            <p>Because seven ate nine XDDDD</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> Tugas kecil. Dibuat dengan ❤️</p>
+    <a href="#" class="to-top">Kembali ke atas ↑</a>
+  </div>
+</footer>
+  </body>
+</html>
